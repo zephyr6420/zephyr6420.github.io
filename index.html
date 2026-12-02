@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远vlog_小远vlog免费观看网站_小远vlog官方视频门户</title>
+<meta name="description" content="小远vlog官方网站，专注原创生活影像与真实记录的内容平台，汇聚旅行、城市探索与日常记录的高清正版视频，持续运营的创作者社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312181f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffd166' stroke-width='4'/%3E%3Cpath d='M27 23l16 9-16 9z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#12181f;
+  --ink-2:#1d2731;
+  --line:rgba(255,255,255,.12);
+  --txt:#e8edf2;
+  --muted:#9aa8b6;
+  --acc:#ffd166;
+  --acc-2:#4ad4c0;
+  --card:#182028;
+  --radius:16px;
+  --head-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;background:var(--ink);color:var(--txt);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,209,102,.35);padding:4px 12px;border-radius:999px;margin-bottom:16px}
+h2{font-size:clamp(22px,3vw,32px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:760px;margin-bottom:34px;font-size:15px}
+
+/* 吸顶：公告条 + 页头 */
+.sticky{position:sticky;top:0;z-index:60}
+.notice{background:linear-gradient(90deg,#22303c,#1a2530);color:#dfe8ef;font-size:13px;border-bottom:1px solid var(--line)}
+.notice .wrap{display:flex;gap:14px;align-items:center;min-height:40px;flex-wrap:wrap;padding-block:6px}
+.notice b{color:var(--acc)}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--acc-2);box-shadow:0 0 0 4px rgba(74,212,192,.15)}
+header{background:rgba(18,24,31,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.02em}
+.brand .logo{width:34px;height:34px;border-radius:10px;background:var(--ink-2);display:grid;place-items:center;border:1px solid var(--line)}
+.brand .logo svg{width:18px;height:18px}
+.brand small{display:block;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.18em}
+nav.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav.links a{padding:8px 12px;border-radius:10px;font-size:14px;color:#cfd8e1;transition:.2s}
+nav.links a:hover{background:rgba(255,255,255,.07);color:#fff}
+.searchbox{display:flex;align-items:center;gap:6px;background:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px}
+.searchbox input{background:none;border:none;outline:none;color:var(--txt);width:150px;font-size:13px;font-family:inherit}
+.searchbox input::placeholder{color:#6f7f8e}
+.searchbox button{border:none;background:var(--acc);color:#1a1a1a;font-weight:700;font-size:12px;padding:6px 12px;border-radius:999px;cursor:pointer;font-family:inherit}
+.searchhint{font-size:12px;color:var(--acc-2);min-height:0}
+.burger{display:none;margin-left:auto;background:var(--ink-2);border:1px solid var(--line);color:var(--txt);border-radius:10px;width:42px;height:40px;font-size:18px;cursor:pointer}
+
+/* 首屏：左文右侧大图 + 数据条 */
+.hero{padding:56px 0 64px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 420px at 85% -10%,rgba(74,212,192,.14),transparent 60%),
+  radial-gradient(700px 380px at 8% 110%,rgba(255,209,102,.10),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;minmax:0}
+h1{font-size:clamp(30px,4.4vw,52px);letter-spacing:-.01em;margin-bottom:16px}
+h1 .hl{color:var(--acc)}
+.lead{color:#c3cfd9;font-size:16px;max-width:600px}
+.hero-btns{display:flex;gap:12px;margin:26px 0 22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;border:1px solid transparent;transition:.2s;font-family:inherit}
+.btn-p{background:var(--acc);color:#151515}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,209,102,.22)}
+.btn-s{background:transparent;color:var(--txt);border-color:var(--line)}
+.btn-s:hover{border-color:var(--acc-2);color:var(--acc-2)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.stat b{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--acc)}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art .frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0e141a;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.hero-art img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-art .badge{position:absolute;left:-18px;bottom:26px;background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:12px;color:var(--muted);backdrop-filter:blur(6px)}
+.hero-art .badge b{color:var(--acc-2);font-size:15px;display:block}
+
+/* 关键词解析 */
+.analysis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.analysis .block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.analysis .block.wide{grid-column:1/-1}
+.analysis h3{font-size:18px;margin-bottom:10px;color:var(--acc)}
+.analysis p{color:#c2cdd7;font-size:14.5px;margin-bottom:12px}
+
+/* 视频区：一幅重点大图 + 文字列表 */
+.feature{display:grid;grid-template-columns:5fr 5fr;gap:26px;align-items:start}
+.feature .cover{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;background:#0e141a}
+.feature .cover img{aspect-ratio:16/9;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
+.play span{width:58px;height:58px;border-radius:50%;background:rgba(255,209,102,.92);color:#151515;display:grid;place-items:center;font-size:20px;padding-left:4px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:12px}
+.tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:999px;background:rgba(74,212,192,.12);color:var(--acc-2);border:1px solid rgba(74,212,192,.3)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.act{border:1px solid var(--line);background:transparent;color:#cfd8e1;border-radius:999px;padding:6px 13px;font-size:12.5px;cursor:pointer;font-family:inherit;transition:.2s;display:inline-flex;gap:6px;align-items:center}
+.act:hover{border-color:var(--acc);color:var(--acc)}
+.act.on{background:rgba(255,209,102,.14);border-color:var(--acc);color:var(--acc)}
+.vlist{display:flex;flex-direction:column}
+.vitem{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line);min-width:0}
+.vitem:last-child{border-bottom:none}
+.vnum{color:var(--acc-2);font-weight:800;font-size:13px;padding-top:3px;letter-spacing:.05em}
+.vitem h4{font-size:15.5px;margin-bottom:4px}
+.vitem p{font-size:13px;color:var(--muted);margin-bottom:6px}
+.vitem .meta{margin-top:0}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+.topic.feature-topic{grid-column:span 3;display:grid;grid-template-columns:4fr 6fr;gap:24px;align-items:center}
+.topic img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;border:1px solid var(--line)}
+.topic h3{font-size:17px}
+.topic .status{font-size:11px;color:var(--acc);border:1px solid rgba(255,209,102,.35);padding:2px 9px;border-radius:999px;align-self:flex-start}
+.topic ul{margin:0;padding-left:18px;font-size:13.5px;color:#bcc8d3}
+.topic ul li{margin-bottom:4px}
+.topic p{font-size:13.5px;color:var(--muted);margin:0}
+
+/* 作者：双列简介 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{display:grid;grid-template-columns:64px 1fr;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;color:#10202a;border:2px solid rgba(255,255,255,.2)}
+.author h3{font-size:16px;margin-bottom:2px}
+.author .role{font-size:12px;color:var(--acc-2);margin-bottom:6px}
+.author p{font-size:13px;color:#bcc8d3;margin:0}
+.author .nums{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:8px;flex-wrap:wrap}
+.author .nums b{color:var(--txt)}
+.author-btn{margin-top:10px;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--acc);padding:5px 12px;border-radius:999px;cursor:pointer;font-family:inherit}
+.author-btn:hover{border-color:var(--acc)}
+
+/* 榜单 / 索引 */
+.boards{display:grid;grid-template-columns:2fr 3fr;gap:24px;align-items:start}
+.board{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.board h3{font-size:16px;margin-bottom:14px}
+.rank{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.5px;align-items:baseline}
+.rank:last-child{border-bottom:none}
+.rank b{color:var(--acc);width:22px;flex:none}
+.rank span{color:var(--muted);margin-left:auto;font-size:12px;flex:none}
+.indexlist{display:flex;flex-direction:column;gap:12px}
+.idx{display:grid;grid-template-columns:100px 1fr;gap:14px;align-items:center}
+.idx img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line)}
+.idx h4{font-size:14.5px;margin-bottom:2px}
+.idx p{font-size:12.5px;color:var(--muted);margin:0}
+
+/* 评论：评分摘要 + 双列短评 */
+.comment-wrap{display:grid;grid-template-columns:3fr 7fr;gap:26px;align-items:start}
+.score{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center}
+.score b{font-size:44px;color:var(--acc);display:block;line-height:1.1}
+.score .stars{color:var(--acc);letter-spacing:3px;font-size:16px;margin:6px 0}
+.score p{font-size:12.5px;color:var(--muted);margin:0}
+.bars{margin-top:16px;text-align:left;font-size:12px;color:var(--muted)}
+.bar{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.bar i{display:block;height:6px;border-radius:4px;background:var(--acc);flex:none}
+.bar .track{flex:1;height:6px;background:rgba(255,255,255,.1);border-radius:4px;overflow:hidden}
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cm{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:13.5px;color:#c7d2dc;min-width:0}
+.cm .who{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12.5px;color:var(--acc-2)}
+.cm .who .mini{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#10202a;font-weight:800}
+.cm p{margin:0}
+
+/* FAQ + 动态 + 联系 */
+.two-col{display:grid;grid-template-columns:3fr 2fr;gap:30px;align-items:start}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:700;font-size:14.5px;list-style:none;position:relative;padding-right:24px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:0;top:-2px;color:var(--acc);font-size:18px}
+details[open] summary::after{content:"–"}
+details p{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.news{list-style:none;margin:0;padding:0}
+.news li{border-left:2px solid var(--acc);padding:0 0 16px 16px;position:relative}
+.news li::before{content:"";position:absolute;left:-5px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.news b{display:block;font-size:14px}
+.news span{font-size:12px;color:var(--muted)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:20px}
+.contact p{font-size:13.5px;color:var(--muted)}
+.contact .btn{margin-top:6px}
+
+/* 页脚 */
+footer{background:#0d1319;border-top:1px solid var(--line);padding:48px 0 26px;font-size:13.5px;color:var(--muted)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:30px}
+footer h4{color:var(--txt);font-size:14px;margin-bottom:12px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:7px}
+footer a:hover{color:var(--acc)}
+.copy{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px}
+
+/* toast / modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);background:var(--acc);color:#151515;font-weight:700;font-size:13.5px;padding:10px 20px;border-radius:999px;opacity:0;transition:.35s;z-index:120;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(6,10,14,.72);display:none;place-items:center;z-index:130;padding:20px}
+.modal.open{display:grid}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:460px;width:100%;padding:26px;position:relative}
+.modal h3{font-size:18px;margin-bottom:10px}
+.modal p{font-size:13.5px;color:var(--muted)}
+.modal .close{position:absolute;top:12px;right:14px;background:none;border:none;color:var(--muted);font-size:22px;cursor:pointer;line-height:1}
+.modal textarea{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:10px;font-family:inherit;font-size:13px;resize:vertical}
+.totop{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--ink-2);border:1px solid var(--line);color:var(--acc);font-size:16px;cursor:pointer;display:none;place-items:center;z-index:90}
+.totop.show{display:grid}
+.hidden-by-search{display:none !important}
+
+@media (max-width:960px){
+  .hero-grid,.feature,.boards,.comment-wrap,.two-col,.analysis{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic.feature-topic{grid-column:span 2;grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  nav.links{display:none;order:3;width:100%;flex-direction:column;padding-bottom:12px}
+  nav.links.open{display:flex}
+  .burger{display:block}
+  .searchbox{margin-left:auto}
+  .searchbox input{width:110px}
+  .hero-art .badge{left:0}
+}
+@media (max-width:640px){
+  .topic-grid,.authors,.comments,.fgrid,.stats{grid-template-columns:1fr}
+  .topic.feature-topic{grid-column:span 1}
+  .idx{grid-template-columns:80px 1fr}
+  .author{grid-template-columns:52px 1fr}
+  .avatar{width:52px;height:52px;font-size:18px}
+  .searchbox{display:none}
+  section{padding:44px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span>官方公告：<b>「小远vlog」冬季城市影像企划</b> 已上线第 3 期，新增 6 条高清正版短片；创作者开放日报名通道同步开启。</span>
+      <span>内容更新于 2026-11-27</span>
+    </div>
+  </div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#ffd166" stroke-width="2"/><path d="M10 8l6 4-6 4z" fill="#ffd166"/></svg>
+        </span>
+        <span>小远vlog<small>OFFICIAL VIDEO</small></span>
+      </a>
+      <nav class="links" id="navlinks" aria-label="主导航">
+        <a href="#hero">首页</a>
+        <a href="#analysis">品牌解析</a>
+        <a href="#videos">视频内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#community">口碑</a>
+        <a href="#help">帮助与投稿</a>
+      </nav>
+      <form class="searchbox" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">小远vlog 官方网站</span>
+        <h1>小远vlog<span class="hl">官网</span> · 真实记录，持续生长的视频品牌</h1>
+        <p class="lead">小远vlog 是一个以真实生活影像为核心的原创视频品牌与企业内容平台。我们深耕城市探索、旅行见闻与日常记录垂直领域，用高清正版的短片陪伴每一位观众，也为创作者搭建值得信赖的内容生态。</p>
+        <div class="hero-btns">
+          <a class="btn btn-p" href="#videos">立即观看正片</a>
+          <a class="btn btn-s" href="#authors">认识创作者</a>
+          <button class="btn btn-s" id="shareTop" type="button">分享官网</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1268">0</b><span>高清原创短片</span></div>
+          <div class="stat"><b data-count="47">0</b><span>签约创作者</span></div>
+          <div class="stat"><b data-count="38">0</b><span>城市足迹（万+人次观看）</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 600'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231f3a52'/%3E%3Cstop offset='.55' stop-color='%2344637a'/%3E%3Cstop offset='1' stop-color='%23d9a86a'/%3E%3C/linearGradient%3E%3ClinearGradient id='water' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23c8a06a'/%3E%3Cstop offset='1' stop-color='%232a3f4f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='600' fill='url(%23sky)'/%3E%3Ccircle cx='340' cy='180' r='62' fill='%23ffd9a0' opacity='.85'/%3E%3Crect y='360' width='480' height='240' fill='url(%23water)'/%3E%3Cg fill='%23182731'%3E%3Crect x='40' y='250' width='46' height='110'/%3E%3Crect x='96' y='210' width='34' height='150'/%3E%3Crect x='140' y='276' width='52' height='84'/%3E%3Crect x='392' y='232' width='40' height='128'/%3E%3Crect x='366' y='286' width='22' height='74'/%3E%3C/g%3E%3Cg stroke='%23182731' stroke-width='3'%3E%3Cpath d='M40 250l23-22 23 22' fill='none'/%3E%3Cpath d='M392 232l20-18 20 18' fill='none'/%3E%3C/g%3E%3Cg fill='%23ffd9a0' opacity='.55'%3E%3Ccircle cx='58' cy='272' r='4'/%3E%3Ccircle cx='106' cy='238' r='4'/%3E%3Ccircle cx='160' cy='300' r='4'/%3E%3Ccircle cx='406' cy='262' r='4'/%3E%3C/g%3E%3Cpath d='M0 420q120-26 240 0t240 0v22q-120 26-240 0T0 442z' fill='%23f0dfc0' opacity='.18'/%3E%3Cg fill='%230b1116'%3E%3Crect x='196' y='430' width='88' height='6' rx='3'/%3E%3Cpath d='M206 436l10 26h-12zM274 436l-10 26h12z'/%3E%3Cpath d='M232 436v34h16v-34z'/%3E%3C/g%3E%3Cg stroke='%23ffd166' stroke-width='2' fill='none' opacity='.8'%3E%3Crect x='18' y='18' width='444' height='564' rx='10'/%3E%3C/g%3E%3Cg fill='%23e8edf2' font-family='sans-serif' font-size='13'%3E%3Ctext x='34' y='52'%3EREC 00:12:46%3C/text%3E%3Ctext x='34' y='560'%3E01 / 冬季城市影像%3C/text%3E%3C/g%3E%3C/svg%3E" alt="小远vlog官方首屏主视觉：黄昏城市水岸与记录镜头界面" width="480" height="600">
+        </div>
+        <div class="badge"><b>本周首推</b>《城市清晨的第一班地铁》· 4K 正版</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <span class="eyebrow">品牌解析</span>
+      <h2>关于小远vlog：一个视频品牌的关键词解读</h2>
+      <p class="sub">作为持续运营的视频官方网站，我们把“小远vlog”拆成可以理解、可以参与的四个层面：品牌、内容、创作者与社区。以下解析用于帮助新观众快速认识我们的企业定位与内容生态。</p>
+      <div class="analysis">
+        <div class="block">
+          <h3>一、品牌层：从个人记录到企业化运营</h3>
+          <p>“小远vlog”最初只是一部手持相机和一条三十秒的街景短片。经过数年深耕，它已经成长为一个具备完整选题会、拍摄排期、后期审片与版权备案流程的内容品牌。我们坚持原创与正版，所有公开分发的短片均完成素材授权与音乐版权确认，观众在官网看到的每一帧都可追溯来源。</p>
+          <p>品牌化的意义不只是规模化，而是让记录保持稳定。我们建立了季度内容规划表，把城市探索、日常记录与人物访谈分配到不同档期，避免因流量波动而牺牲品质。企业内部的审片小组由导演、剪辑与内容运营共同组成，对叙事节奏、画面色彩与声音层次逐项复核，确保观众在任何设备上都能获得高清、舒适的观看体验。</p>
+          <p>我们也在尝试让品牌更有温度：每一条正式发布的作品都会附上拍摄手记，说明设备、路线与当天的天气。这些细节看似琐碎，却构成了小远vlog与观众之间的信任基础，也是“值得信赖”这四个字最具体的落实方式。</p>
+        </div>
+        <div class="block">
+          <h3>二、内容层：真实记录与可复用的方法</h3>
+          <p>内容方向围绕四个关键词展开：城市、旅途、日常与人物。城市探索关注街巷、市场、旧建筑与公共交通；旅行见闻强调路线可行性与在地文化；日常记录捕捉做饭、通勤、整理房间等微小场景；人物访谈则把镜头交给手艺人、店主与普通上班族。四类内容共享同一套拍摄准则：不摆拍、不虚构冲突、不夸大情绪。</p>
+          <p>为了让内容可复用，我们把每条短片拆成“选题卡—拍摄清单—素材归档—成片复盘”四步。拍摄清单里会写明光线条件、收音方案与备用镜头；素材归档按日期、地点、人物三字段命名，方便二次剪辑与专题重组。观众看到的是成片，团队保留的是一套可以不断迭代的方法论。</p>
+          <p>在题材选择上，我们刻意保留一定比例的“无用之美”：雨天的屋檐、凌晨的便利店、慢速驶过的公交。这些镜头不承担信息量，却承担情绪价值。我们认为一个健康的视频品牌既要提供攻略与干货，也要允许观众在影像里安静地待一会儿。</p>
+        </div>
+        <div class="block">
+          <h3>三、创作者层：开放的社区与清晰的成长路径</h3>
+          <p>小远vlog 的创作者生态分为签约作者、合作作者与社区投稿三类。签约作者参与官方企划，获得拍摄支持与分成；合作作者按专题供稿，保留个人风格；社区投稿面向所有观众，通过投稿入口提交素材或完整短片，经编辑初筛后进入试播池。三类作者共享同一套数据看板，可以看到播放、完播与收藏的变化。</p>
+          <p>我们为新人准备了选题模板与剪辑参考清单，也定期举办线上看片会，由资深作者逐条点评。点评不评价设备贵贱，只讨论叙事是否成立、声音是否干净、镜头是否有必要。这种偏“手艺”的评价体系，让社区氛围保持了难得的平和，也让更多普通记录者愿意迈出第一步。</p>
+        </div>
+        <div class="block">
+          <h3>四、社区层：互动、口碑与长期陪伴</h3>
+          <p>官网的评论区不是流量战场，而是内容的一部分。我们鼓励观众写具体的观后感，比如某条街的光线、某段环境声的处理，而不是简单的“好看”。评分摘要会定期汇总观众反馈，显示叙事、画面、声音三个维度的平均分，编辑团队据此调整下一季的选题配比。</p>
+          <p>互动功能也围绕“陪伴”设计：点赞与收藏帮助作者判断内容价值，分享功能让好作品抵达更多同好，投稿入口把观众变成参与者。我们相信一个视频品牌的长期影响力，来自持续、稳定、可预期的更新，而不是偶尔的爆款。小远vlog 会继续以官网为内容中枢，把每一季的企划、作者动态与社区活动沉淀下来，形成可以被回看的档案。</p>
+          <p>如果你刚认识我们，建议先从“视频内容”板块的焦点短片看起，再进入专题企划了解完整脉络；如果你是创作者，欢迎直接使用投稿入口，我们会在五个工作日内给出一份具体的反馈。真实、温暖、有力量，是小远vlog对内容的要求，也是我们对自己的要求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频内容：一幅重点大图 + 文字列表 -->
+  <section id="videos">
+    <div class="wrap">
+      <span class="eyebrow">精品内容</span>
+      <h2>本周焦点与热门视频流</h2>
+      <p class="sub">小远vlog 官网每周更新高清正版短片，焦点内容配独立封面，其余条目以文字索引呈现，方便快速浏览与收藏。</p>
+      <div class="feature">
+        <article>
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2324374a'/%3E%3Cstop offset='1' stop-color='%230f1a24'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23m)'/%3E%3Cg stroke='%23ffd166' stroke-width='2' opacity='.85' fill='none'%3E%3Cpath d='M0 300h640'/%3E%3Cpath d='M0 260h640' opacity='.4'/%3E%3C/g%3E%3Cg fill='%234ad4c0'%3E%3Crect x='60' y='150' width='70' height='150' rx='4' opacity='.75'/%3E%3Crect x='150' y='110' width='46' height='190' rx='4' opacity='.55'/%3E%3Crect x='470' y='130' width='60' height='170' rx='4' opacity='.65'/%3E%3C/g%3E%3Cg fill='%23f2e3c6'%3E%3Ccircle cx='300' cy='150' r='26'/%3E%3Cpath d='M288 176h24l10 124h-44z'/%3E%3C/g%3E%3Cg fill='%23ffd166'%3E%3Crect x='330' y='196' width='90' height='8' rx='4'/%3E%3C/g%3E%3Cg fill='%23e8edf2' font-family='sans-serif' font-size='14'%3E%3Ctext x='36' y='44'%3E小远vlog · 焦点短片%3C/text%3E%3C/g%3E%3C/svg%3E" alt="焦点短片《城市清晨的第一班地铁》封面：站台人影与轨道光线" width="640" height="360">
+            <div class="play" aria-hidden="true"><span>▶</span></div>
+          </div>
+          <h3 style="margin-top:16px">《城市清晨的第一班地铁》</h3>
+          <p style="color:#bcc8d3;font-size:14px">从五点四十分的首班车开始，跟拍三位通勤者的清晨。全片以环境声为主，保留站台广播与列车进站的层次，适合喜欢城市观察的观众。</p>
+          <div class="meta"><span class="tag">城市探索</span><span class="tag">清晨记录</span><span>作者：小远</span><span>播放 12.6 万</span><span>点赞 8,412</span></div>
+          <div class="actions">
+            <button class="act" data-like type="button">♡ 点赞 <b>8412</b></button>
+            <button class="act" data-fav type="button">☆ 收藏</button>
+            <button class="act" data-copy type="button">复制链接</button>
+            <button class="act" data-report type="button">反馈</button>
+          </div>
+        </article>
+        <div class="vlist">
+          <div class="vitem" data-searchable>
+            <span class="vnum">01</span>
+            <div>
+              <h4>《菜市场里的一天：摊主的手与秤》</h4>
+              <p>用特写镜头记录称重、找零与收摊，呈现最日常的交易节奏。</p>
+              <div class="meta"><span class="tag">日常记录</span><span>作者：陈小满</span><span>播放 6.8 万</span><span>点赞 3,207</span></div>
+              <div class="actions"><button class="act" data-like type="button">♡ 点赞 <b>3207</b></button><button class="act" data-fav type="button">☆ 收藏</button></div>
+            </div>
+          </div>
+          <div class="vitem" data-searchable>
+            <span class="vnum">02</span>
+            <div>
+              <h4>《一条江的黄昏：慢速镜头练习》</h4>
+              <p>慢速与延时交替，讲解如何在不使用大型设备的情况下拍好水面。</p>
+              <div class="meta"><span class="tag">教程干货</span><span>作者：林野</span><span>播放 5.1 万</span><span>点赞 2,684</span></div>
+              <div class="actions"><button class="act" data-like type="button">♡ 点赞 <b>2684</b></button><button class="act" data-fav type="button">☆ 收藏</button></div>
+            </div>
+          </div>
+          <div class="vitem" data-searchable>
+            <span class="vnum">03</span>
+            <div>
+              <h4>《旧书店的第三次搬迁》</h4>
+              <p>一次长达半年的跟踪拍摄，记录店主如何为一万册书寻找新家。</p>
+              <div class="meta"><span class="tag">人物访谈</span><span>作者：周与安</span><span>播放 4.4 万</span><span>点赞 2,115</span></div>
+              <div class="actions"><button class="act" data-like type="button">♡ 点赞 <b>2115</b></button><button class="act" data-fav type="button">☆ 收藏</button></div>
+            </div>
+          </div>
+          <div class="vitem" data-searchable>
+            <span class="vnum">04</span>
+            <div>
+              <h4>《下雨天不出门：一个人的厨房》</h4>
+              <p>十五分钟的慢节奏记录，做一顿热汤面，顺便聊聊独处的感受。</p>
+              <div class="meta"><span class="tag">生活方式</span><span>作者：苏禾</span><span>播放 7.9 万</span><span>点赞 4,530</span></div>
+              <div class="actions"><button class="act" data-like type="button">♡ 点赞 <b>4530</b></button><button class="act" data-fav type="button">☆ 收藏</button></div>
+            </div>
+          </div>
+          <div class="vitem" data-searchable>
+            <span class="vnum">05</span>
+            <div>
+              <h4>《骑行三十公里：城郊断桥与芦苇》</h4>
+              <p>一条可复用的周末路线，附路况提示与拍摄机位建议。</p>
+              <div class="meta"><span class="tag">户外活动</span><span>作者：阿野</span><span>播放 3.6 万</span><span>点赞 1,902</span></div>
+              <div class="actions"><button class="act" data-like type="button">♡ 点赞 <b>1902</b></button><button class="act" data-fav type="button">☆ 收藏</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <span class="eyebrow">专题企划</span>
+      <h2>正在更新的专题：从一条街到一座城</h2>
+      <p class="sub">专题是小远vlog 官网组织内容的核心方式，每个专题包含固定跟拍对象与更新节奏，便于观众连续追看。</p>
+      <div class="topic-grid">
+        <article class="topic feature-topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23131d26'/%3E%3Cg stroke='%23ffd166' stroke-width='2' fill='none' opacity='.7'%3E%3Cpath d='M0 320h640M0 250h640M0 180h640'/%3E%3C/g%3E%3Cg fill='%23335166'%3E%3Crect x='40' y='120' width='90' height='200'/%3E%3Crect x='150' y='70' width='70' height='250'/%3E%3Crect x='240' y='150' width='100' height='170'/%3E%3Crect x='450' y='100' width='80' height='220'/%3E%3Crect x='550' y='160' width='60' height='160'/%3E%3C/g%3E%3Cg fill='%234ad4c0' opacity='.8'%3E%3Crect x='60' y='150' width='12' height='12'/%3E%3Crect x='90' y='190' width='12' height='12'/%3E%3Crect x='170' y='110' width='12' height='12'/%3E%3Crect x='470' y='140' width='12' height='12'/%3E%3Crect x='570' y='200' width='12' height='12'/%3E%3C/g%3E%3Cg fill='%23f2e3c6'%3E%3Ccircle cx='320' cy='330' r='9'/%3E%3C/g%3E%3C/svg%3E" alt="专题《一条街的十二个月》封面：夜色街区与窗口灯光" width="640" height="400">
+          <div>
+            <span class="status">更新中 · 第 3 期</span>
+            <h3 style="margin:10px 0 8px">一条街的十二个月</h3>
+            <p>我们选择同一条老街，每个月拍摄一天，记录店铺更替、屋檐修补与四季光线。专题强调连续性，所有素材按固定机位与固定时段拍摄，方便观众对比时间留下的痕迹。</p>
+            <ul>
+              <li>第 1 期：春天开门的第七家小店</li>
+              <li>第 2 期：夏天傍晚的修鞋摊</li>
+              <li>第 3 期：冬天第一场雨与关门时间</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 6 集</span>
+          <h3>县城青年的一日三餐</h3>
+          <p>跟拍三位年轻人的厨房与食堂，讨论预算、口味与生活的选择。</p>
+          <ul><li>早餐：三块钱的豆浆油条</li><li>午餐：单位食堂的两荤一素</li><li>晚餐：出租屋里的番茄鸡蛋面</li></ul>
+        </article>
+        <article class="topic">
+          <span class="status">更新中 · 第 2 期</span>
+          <h3>手艺人：慢工与镜头</h3>
+          <p>拜访木作、编织与修补匠人，用近景记录手部动作与工具声响。</p>
+          <ul><li>木作：一张凳子的榫卯</li><li>编织：竹篮的起底</li><li>修补：旧伞换骨</li></ul>
+        </article>
+        <article class="topic">
+          <span class="status">预告 · 12 月上线</span>
+          <h3>夜间通勤者</h3>
+          <p>聚焦夜班公交、便利店与医院走廊，记录城市另一套时间表。</p>
+          <ul><li>末班公交的司机</li><li>凌晨补货的店员</li><li>交班前的护士站</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者：双列简介 -->
+  <section id="authors">
+    <div class="wrap">
+      <span class="eyebrow">创作者矩阵</span>
+      <h2>与小远vlog一起记录的创作者</h2>
+      <p class="sub">以下作者长期为官网供稿，擅长领域覆盖城市、人物、生活与户外，他们的作品共同构成了平台的内容生态。</p>
+      <div class="authors">
+        <article class="author" data-searchable>
+          <div class="avatar" style="background:linear-gradient(135deg,#ffd166,#f08a4b)">远</div>
+          <div>
+            <h3>小远</h3>
+            <div class="role">品牌主理人 · 城市探索 / 日常记录</div>
+            <p>从手持相机拍街景开始，习惯用长镜头观察城市的呼吸。相信真实比精巧更有力量，常在片尾保留未剪辑的环境声。负责官网季度企划的整体选题与审片。</p>
+            <div class="nums"><span>作品 <b>126</b></span><span>粉丝 <b>28.4 万</b></span></div>
+            <button class="author-btn" data-author="小远" type="button">查看档案</button>
+          </div>
+        </article>
+        <article class="author" data-searchable>
+          <div class="avatar" style="background:linear-gradient(135deg,#4ad4c0,#3f7fbf)">满</div>
+          <div>
+            <h3>陈小满</h3>
+            <div class="role">签约作者 · 日常记录 / 美食烹饪</div>
+            <p>擅长把最普通的场景拍出节奏感，菜市场、早餐铺与厨房是常驻片场。她的短片很少有旁白，靠动作与声音推进叙事，被观众称为“有烟火气的记录者”。</p>
+            <div class="nums"><span>作品 <b>74</b></span><span>粉丝 <b>12.1 万</b></span></div>
+            <button class="author-btn" data-author="陈小满" type="button">查看档案</button>
+          </div>
+        </article>
+        <article class="author" data-searchable>
+          <div class="avatar" style="background:linear-gradient(135deg,#a78bfa,#5b7cfa)">野</div>
+          <div>
+            <h3>林野</h3>
+            <div class="role">合作作者 · 教程干货 / 户外活动</div>
+            <p>前摄影器材编辑，擅长把技术拆成可操作的步骤。他的教程常用手机实拍演示，强调光线判断与稳定运镜，路线类内容会附完整拍摄清单。</p>
+            <div class="nums"><span>作品 <b>58</b></span><span>粉丝 <b>9.7 万</b></span></div>
+            <button class="author-btn" data-author="林野" type="button">查看档案</button>
+          </div>
+        </article>
+        <article class="author" data-searchable>
+          <div class="avatar" style="background:linear-gradient(135deg,#f28ba8,#c4557c)">禾</div>
+          <div>
+            <h3>苏禾</h3>
+            <div class="role">合作作者 · 生活方式 / 治愈影像</div>
+            <p>关注独处、慢节奏与居住空间，作品常以十五分钟长镜头呈现做饭与整理。她认为影像不必制造情绪，只需要给情绪一个停留的地方。</p>
+            <div class="nums"><span>作品 <b>41</b></span><span>粉丝 <b>7.3 万</b></span></div>
+            <button class="author-btn" data-author="苏禾" type="button">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 + 图文索引 -->
+  <section id="boards">
+    <div class="wrap">
+      <span class="eyebrow">数据榜单</span>
+      <h2>热度榜与图文索引</h2>
+      <p class="sub">榜单依据官网真实播放、完播与收藏数据生成，每周一更新；图文索引用于快速回顾近期精品内容。</p>
+      <div class="boards">
+        <div class="board">
+          <h3>本周热度榜</h3>
+          <div class="rank"><b>1</b>城市清晨的第一班地铁<span>12.6 万</span></div>
+          <div class="rank"><b>2</b>下雨天不出门：一个人的厨房<span>7.9 万</span></div>
+          <div class="rank"><b>3</b>菜市场里的一天：摊主的手与秤<span>6.8 万</span></div>
+          <div class="rank"><b>4</b>一条江的黄昏：慢速镜头练习<span>5.1 万</span></div>
+          <div class="rank"><b>5</b>旧书店的第三次搬迁<span>4.4 万</span></div>
+          <div class="rank"><b>6</b>骑行三十公里：城郊断桥与芦苇<span>3.6 万</span></div>
+        </div>
+        <div class="indexlist">
+          <div class="idx">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 125'%3E%3Crect width='200' height='125' fill='%232a3d4d'/%3E%3Cg fill='%23ffd166'%3E%3Ccircle cx='150' cy='35' r='16'/%3E%3C/g%3E%3Cpath d='M0 95l60-30 50 24 50-28 40 20v44H0z' fill='%233c586b'/%3E%3C/svg%3E" alt="图文索引封面：山脊与日落色块" width="200" height="125">
+            <div><h4>旅途复盘：三天两夜的山中路线</h4><p>路线、住宿与拍摄机位的一次完整整理。</p></div>
+          </div>
+          <div class="idx">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 125'%3E%3Crect width='200' height='125' fill='%231f2e33'/%3E%3Cg stroke='%234ad4c0' stroke-width='3' fill='none'%3E%3Ccircle cx='70' cy='62' r='30'/%3E%3Ccircle cx='130' cy='62' r='30'/%3E%3C/g%3E%3C/svg%3E" alt="图文索引封面：两只交接的镜头图形" width="200" height="125">
+            <div><h4>器材手记：一台相机的两年</h4><p>使用痕迹、维修记录与真实优缺点。</p></div>
+          </div>
+          <div class="idx">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 125'%3E%3Crect width='200' height='125' fill='%23312a27'/%3E%3Cg fill='%23f2c14e'%3E%3Crect x='30' y='40' width='30' height='60'/%3E%3Crect x='75' y='25' width='30' height='75'/%3E%3Crect x='120' y='55' width='30' height='45'/%3E%3C/g%3E%3C/svg%3E" alt="图文索引封面：书脊色块排列" width="200" height="125">
+            <div><h4>书架计划：把书按城市排列</h4><p>一次关于阅读与居住空间的整理尝试。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section id="community">
+    <div class="wrap">
+      <span class="eyebrow">社区口碑</span>
+      <h2>观众怎么说：评分摘要与双列短评</h2>
+      <p class="sub">官网评论来自真实观看记录，评分维度包括叙事、画面与声音三项，汇总结果每月更新一次。</p>
+      <div class="comment-wrap">
+        <div class="score">
+          <b>4.8</b>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>基于 3,216 条有效评价</p>
+          <div class="bars">
+            <div class="bar"><span>叙事</span><span class="track"><i style="width:94%"></i></span></div>
+            <div class="bar"><span>画面</span><span class="track"><i style="width:90%"></i></span></div>
+            <div class="bar"><span>声音</span><span class="track"><i style="width:88%"></i></span></div>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="cm"><div class="who"><span class="mini" style="background:#ffd166">阿</span>阿灯</div><p>最打动我的是地铁那条片子的环境声，站台广播和车轮摩擦声没有被音乐盖掉，听完像真的站了一次早班车。</p></div>
+          <div class="cm"><div class="who"><span class="mini" style="background:#4ad4c0">木</span>木子</div><p>教程很实在，手机也能拍出层次。建议下次把稳定器的替代方案再展开讲一下，我这种没有设备的观众很需要。</p></div>
+          <div class="cm"><div class="who"><span class="mini" style="background:#a78bfa">南</span>南风</div><p>看了菜市场那期，突然想起小时候跟着外婆买菜的早晨。这种不煽情的记录反而更让人记得住。</p></div>
+          <div class="cm"><div class="who"><span class="mini" style="background:#f28ba8">一</span>一只碗</div><p>专题企划的连续性做得很好，同一条街三个月的变化对比看下来，有一种慢慢认识一个地方的感觉。</p></div>
+          <div class="cm"><div class="who"><span class="mini" style="background:#7ecb8f">周</span>周周</div><p>更新比较稳定，每周都能等到新片，这一点在现在的平台里挺难得的。希望能多一些人物访谈。</p></div>
+          <div class="cm"><div class="who"><span class="mini" style="background:#f0a35e">老</span>老陈</div><p>画质确实高清，下载后在大屏上看也没有明显压缩痕迹。作为观众，正版来源这点让我更愿意长期关注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 帮助 + 动态 + 投稿 -->
+  <section id="help">
+    <div class="wrap">
+      <span class="eyebrow">帮助与参与</span>
+      <h2>常见问题、企业动态与投稿入口</h2>
+      <p class="sub">无论你是观众还是创作者，都可以在这里找到关于小远vlog官网的使用说明与参与方式。</p>
+      <div class="two-col">
+        <div>
+          <h3 style="font-size:18px;margin-bottom:14px">FAQ 帮助</h3>
+          <details><summary>官网的视频可以免费观看吗？</summary><p>大部分原创短片在官网免费观看，画质为高清正版。部分专题合集提供下载，需在作品页确认授权说明后使用。</p></details>
+          <details><summary>如何收藏喜欢的视频？</summary><p>在视频条目下方点击“收藏”即可切换状态，收藏记录保存在当前浏览器中，便于下次快速回看。</p></details>
+          <details><summary>投稿有什么要求？</summary><p>接受原创短片、素材片段与选题提案。要求画面稳定、声音清晰、无第三方未授权音乐，并附上拍摄说明与素材授权声明。</p></details>
+          <details><summary>审核需要多久？</summary><p>编辑团队一般在五个工作日内给出反馈。若进入试播池，会额外通知排期与分成方式。</p></details>
+          <details><summary>可以申请合作或品牌联名吗？</summary><p>欢迎在投稿弹窗中选择“合作洽谈”，留下品牌与需求简述，我们会安排对接。</p></details>
+          <details><summary>为什么有些专题更新较慢？</summary><p>连续性专题需要固定机位与固定时段拍摄，遇到天气或场景变化会顺延。我们宁愿等待合适的光线，也不补拍替代镜头。</p></details>
+        </div>
+        <div>
+          <h3 style="font-size:18px;margin-bottom:14px">企业动态</h3>
+          <ul class="news">
+            <li><b>冬季城市影像企划上线第 3 期</b><span>2026-11-27 · 官方发布</span></li>
+            <li><b>创作者开放日开始报名</b><span>2026-11-20 · 社区活动</span></li>
+            <li><b>官网新增专题合集下载说明</b><span>2026-11-12 · 产品更新</span></li>
+            <li><b>第四季度审片标准调整公告</b><span>2026-11-03 · 内容规范</span></li>
+          </ul>
+          <div class="contact">
+            <h3 style="font-size:16px;margin-bottom:8px">联系我们 / 投稿</h3>
+            <p>投稿邮箱：creator@xiaoyuan-vlog.example<br>合作咨询：合作洽谈入口已并入投稿弹窗，请注明品牌与需求。</p>
+            <button class="btn btn-p" id="submitBtn" type="button">打开投稿入口</button>
+            <button class="btn btn-s" id="shareBtn" type="button">分享本页</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="margin-bottom:12px">
+          <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#ffd166" stroke-width="2"/><path d="M10 8l6 4-6 4z" fill="#ffd166"/></svg></span>
+          <span>小远vlog<small>OFFICIAL VIDEO</small></span>
+        </div>
+        <p>小远vlog 官方网站，专注原创生活影像与城市记录的视频品牌。我们以真实、温暖、有力量的内容，陪伴每一位观众与创作者。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#boards">热度榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#help">投稿入口</a></li>
+          <li><a href="#community">社区口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#analysis">品牌解析</a></li>
+          <li><a href="#help">常见问题</a></li>
+          <li><a href="#help">企业动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>小远vlog 官方网站 | 版权所有 © 2026 | 持续运营中</span>
+      <span>原创内容 · 正版授权 · 高清发布 | 备案号：示例备案 000000</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">请留下你的作品链接或选题想法，编辑团队会在五个工作日内反馈。</p>
+    <textarea id="modalText" rows="4" placeholder="例如：一条 3 分钟的街景记录，已授权原创音乐……"></textarea>
+    <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+      <button class="btn btn-p" id="modalSend" type="button">提交</button>
+      <button class="btn btn-s" id="modalCancel" type="button">取消</button>
+    </div>
+  </div>
+</div>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var links=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索反馈 */
+  var form=document.getElementById('searchForm'),input=document.getElementById('searchInput');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=input.value.trim();
+    if(!q){showToast('请输入视频标题或创作者名称');return;}
+    var items=document.querySelectorAll('[data-searchable]');
+    var hit=0;
+    items.forEach(function(el){
+      var txt=el.textContent||'';
+      var ok=txt.indexOf(q)>-1;
+      el.classList.toggle('hidden-by-search',!ok);
+      if(ok)hit++;
+    });
+    if(hit>0){showToast('已筛选出 '+hit+' 条相关内容');}
+    else{showToast('未找到“'+q+'”，已为你保留全部内容');items.forEach(function(el){el.classList.remove('hidden-by-search');});}
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('[data-like]');
+    if(like){
+      var b=like.querySelector('b');
+      var n=parseInt(b.textContent.replace(/,/g,''),10)||0;
+      if(like.classList.toggle('on')){n++;like.innerHTML='♥ 已赞 <b>'+n+'</b>';showToast('已点赞，感谢支持原创内容');}
+      else{n=Math.max(0,n-1);like.innerHTML='♡ 点赞 <b>'+n+'</b>';}
+      return;
+    }
+    var fav=e.target.closest('[data-fav]');
+    if(fav){
+      if(fav.classList.toggle('on')){fav.innerHTML='★ 已收藏';showToast('已收藏，可稍后在收藏中回看');}
+      else{fav.innerHTML='☆ 收藏';}
+      return;
+    }
+    var copy=e.target.closest('[data-copy]');
+    if(copy){
+      var url='https://xiaoyuan-vlog.example/videos/city-morning-subway';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动选择链接');});
+      }else{showToast('链接已复制');}
+      return;
+    }
+    var rep=e.target.closest('[data-report]');
+    if(rep){openModal('反馈与举报','请描述你遇到的问题，例如画面、声音或版权相关情况。');return;}
+    var ab=e.target.closest('.author-btn');
+    if(ab){openModal(ab.getAttribute('data-author')+' 的创作者档案',ab.getAttribute('data-author')+' 长期为小远vlog官网供稿，擅长真实记录与细节捕捉。作品可在视频内容板块查看，欢迎在评论区留下观后感。');return;}
+  });
+
+  /* 分享 + 数据滚动 + 回到顶部 */
+  function shareHandler(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText('小远vlog 官方网站｜真实记录，持续生长').then(function(){showToast('分享文案已复制');},function(){showToast('分享内容已生成');});
+    }else{showToast('分享内容已生成');}
+  }
+  var s1=document.getElementById('shareTop'),s2=document.getElementById('shareBtn');
+  if(s1)s1.addEventListener('click',shareHandler);
+  if(s2)s2.addEventListener('click',shareHandler);
+
+  var counters=document.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target,target=parseInt(el.getAttribute('data-count'),10),cur=0;
+        var step=Math.max(1,Math.round(target/40));
+        var t=setInterval(function(){
+          cur+=step;
+          if(cur>=target){cur=target;clearInterval(t);}
+          el.textContent=target>999?cur.toLocaleString('en-US'):cur;
+        },28);
+        io.unobserve(el);
+      });
+    },{threshold:.4});
+    counters.forEach(function(c){io.observe(c);});
+  }else{counters.forEach(function(c){c.textContent=c.getAttribute('data-count');});}
+
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal'),modalTitle=document.getElementById('modalTitle'),
+      modalDesc=document.getElementById('modalDesc'),modalText=document.getElementById('modalText');
+  function openModal(title,desc){
+    modalTitle.textContent=title;modalDesc.textContent=desc;modalText.value='';
+    modal.classList.add('open');
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','请留下你的作品链接或选题想法，编辑团队会在五个工作日内反馈。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('modalSend').addEventListener('click',function(){
+    var v=modalText.value.trim();
+    if(!v){showToast('请先填写投稿内容');return;}
+    closeModal();showToast('投稿已提交，感谢你加入内容生态');
+  });
+
+  /* FAQ 展开：一次只展开一个 */
+  var details=document.querySelectorAll('#help details');
+  details.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){details.forEach(function(o){if(o!==d)o.open=false;});}
+    });
+  });
+})();
+</script>
+</body>
+      </html>
